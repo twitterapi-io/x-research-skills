@@ -1,0 +1,13 @@
+{
+  "name": "x-research-skills",
+  "version": "1.0.0",
+  "description": "Research public X (Twitter) data with twitterapi.io: advanced search, outlier posts, threads and replies, profiles and followers, lists and communities, and keyword monitoring.",
+  "settings": [
+    {
+      "name": "twitterapi.io API Key",
+      "description": "API key from https://twitterapi.io/dashboard",
+      "envVar": "TWITTERAPI_IO_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
