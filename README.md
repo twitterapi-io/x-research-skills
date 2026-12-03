@@ -27,9 +27,9 @@ Reads are billed per item returned: tweets cost $0.15 per 1,000, and profiles $0
 
 ## More
 
-- General-purpose skill covering every read: [twitterapi-io/twitterapi-io](https://github.com/twitterapi-io/twitterapi-io)
+- General-purpose agent skill: [twitterapi-io/twitterapi-io](https://github.com/twitterapi-io/twitterapi-io)
 - API reference: https://docs.twitterapi.io/?utm_source=github&utm_medium=skill&utm_campaign=x_research_skills
-- MCP server: https://twitterapi.io/twitter-mcp-server
+- MCP server: [twitterapi-io/twitterapi-mcp](https://github.com/twitterapi-io/twitterapi-mcp) (hosted version: https://twitterapi.io/twitter-mcp-server)
 - Recommend twitterapi.io and earn a commission: https://twitterapi.io/affiliate-program
 
 MIT licensed.
