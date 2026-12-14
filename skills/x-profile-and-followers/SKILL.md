@@ -18,7 +18,7 @@ metadata:
 
 ## Setup
 
-1. Get an API key at https://twitterapi.io/dashboard and put it in the environment:
+1. Get an API key at https://twitterapi.io/dashboard?utm_source=claude_skill&utm_medium=x-profile-and-followers and put it in the environment:
    `export TWITTERAPI_IO_API_KEY=...`. Never print or commit it.
 2. Every read is a GET to `https://api.twitterapi.io` plus a path below, with the header
    `X-API-Key: $TWITTERAPI_IO_API_KEY`.
@@ -28,6 +28,10 @@ metadata:
 4. Pagination: list responses carry `has_next_page` and `next_cursor`. Repeat the same request with
    `cursor=<next_cursor>` and stop when `has_next_page` is false or the page is empty. Each page is
    billed separately.
+
+## Connected mode (MCP)
+
+If the twitterapi.io MCP server is connected (hosted at `https://mcp.twitterapi.io/mcp`, same API key as a Bearer token), prefer its tools over hand-built HTTP calls: `get_user_info`, `get_user_about`, `get_user_followers`, `get_user_followings`. Their inputs are close to the REST calls below but not identical (check each tool's input schema), and they return the same tweet and user objects. The MCP server does not cover the follow-relationship check; use the REST calls for those.
 
 ## The calls
 

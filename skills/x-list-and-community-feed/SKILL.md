@@ -20,7 +20,7 @@ metadata:
 
 ## Setup
 
-1. Get an API key at https://twitterapi.io/dashboard and put it in the environment:
+1. Get an API key at https://twitterapi.io/dashboard?utm_source=claude_skill&utm_medium=x-list-and-community-feed and put it in the environment:
    `export TWITTERAPI_IO_API_KEY=...`. Never print or commit it.
 2. Every read is a GET to `https://api.twitterapi.io` plus a path below, with the header
    `X-API-Key: $TWITTERAPI_IO_API_KEY`.
@@ -30,6 +30,10 @@ metadata:
 4. Pagination: list responses carry `has_next_page` and `next_cursor`. Repeat the same request with
    `cursor=<next_cursor>` and stop when `has_next_page` is false or the page is empty. Each page is
    billed separately.
+
+## Connected mode (MCP)
+
+The twitterapi.io MCP server (`https://mcp.twitterapi.io/mcp`) does not cover lists and Communities yet, so use the REST calls below even when it is connected.
 
 ## The calls
 
